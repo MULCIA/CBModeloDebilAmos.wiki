@@ -26,4 +26,5 @@ Aquí se muestran algunos ejemplos de operaciones.
 
 (Ver diapositiva)
 
+# Modelo débil de Amos
 
