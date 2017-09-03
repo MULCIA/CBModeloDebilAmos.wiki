@@ -12,7 +12,7 @@ En pantalla se muestra una doble hélice de ADN. Esta doble hélice la forman do
 
 Cada cadenas simple tiene una polaridad que viene determinada por según que grupo quedan sin unir en los extremos. Esto hace que la doble hélice se forme con dos cadenas simples de forma antiparalela o, con polaridades opuestas.
 
-Para terminar, las cadenas simples las forman nucleotidos que son una base nitrogenada, que puede ser A,C,G,T. Y esta está unida a un azucar de cinco atomos de carbono a través del primer átomo. Los dos grupos: fosfodiester e hidrógeno, son los que se muestran respectivamente unidos al azucar a través del átomo quinto y átomo tercero.
+Para terminar, las cadenas simples las forman nucleotidos que son una base nitrogenada, que puede ser A,C,G,T. Y esta está unida a un azúcar de cinco átomos de carbono a través del primer átomo. Los dos grupos: fosfodiester e hidrógeno, son los que se muestran respectivamente unidos al azúcar a través del átomo quinto y átomo tercero.
 
 # Computación molecular
 
@@ -21,3 +21,9 @@ Explicado en qué consiste el ADN, que es el sustrato que permitirá hacer compu
 (Ver diapositiva)
 
 # Operaciones con moléculas de ADN
+
+Aquí se muestran algunos ejemplos de operaciones.
+
+(Ver diapositiva)
+
+
