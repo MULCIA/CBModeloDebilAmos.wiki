@@ -1,0 +1,23 @@
+# Portada
+
+En esta presentación se va a abordar la resolución del problema de la generación de permutaciones desde el punto de vista de la computación molecular y, también, el problema del camino hamiltoniano sobre un grafo.
+
+Se explica en este orden debido a que el diseño del programa es muy similar, y se necesita el modelado del primer problema para resolver el segundo problema.
+
+Antes de entrar a hablar sobre dichos problemas, se va a hacer una breve introducción a la computación molecular.
+
+# ADN
+
+En pantalla se muestra una doble hélice de ADN. Esta doble hélice la forman dos cadenas simples de ADN unida a través de las bases por puentes de hidrógeno. Que pueden ser dos o tres puentes según cuales sean las bases que se unen, y que dan más fuerza a ese enlace.
+
+Cada cadenas simple tiene una polaridad que viene determinada por según que grupo quedan sin unir en los extremos. Esto hace que la doble hélice se forme con dos cadenas simples de forma antiparalela o, con polaridades opuestas.
+
+Para terminar, las cadenas simples las forman nucleotidos que son una base nitrogenada, que puede ser A,C,G,T. Y esta está unida a un azucar de cinco atomos de carbono a través del primer átomo. Los dos grupos: fosfodiester e hidrógeno, son los que se muestran respectivamente unidos al azucar a través del átomo quinto y átomo tercero.
+
+# Computación molecular
+
+Explicado en qué consiste el ADN, que es el sustrato que permitirá hacer computo, pasamos a describir en qué consiste este tipo de computación.
+
+(Ver diapositiva)
+
+# Operaciones con moléculas de ADN
