@@ -28,3 +28,17 @@ Aquí se muestran algunos ejemplos de operaciones.
 
 # Modelo débil de Amos
 
+Aquí se describe brevemente en qué consiste el modelo débil de Amos.
+
+Se parte con un tubo de ensayo que contiene un multiconjunto finito de cadenas con alfabeto que se muestra, correspondiente con las bases de los nucleotidos: Adenina, Guanina, Timina y Citosina.
+
+Sobre ese tubo se ejecutan una serie de operaciones, llamadas primitivas:
+
+* La operación quitar consiste en dado un tubo y un número finito de de cadenas, se devuelve un tubo eliminan todas aquellas cadenas que contengan, al menos, una ocurrencia de alguna de dichas cadenas.
+* Se devuelven desde 1 hasta n copias del tubo principal.
+* Dados una serie de tubos, se devuelve un único tubo que contiene la union de todos los tubos recibidos como multiconjuntos.
+* Dado un tubo, se selecciona aleatoriamente un elemento en caso de que el tubo no esté vacío.
+
+# Problema de la generación de permutaciones
+
+
