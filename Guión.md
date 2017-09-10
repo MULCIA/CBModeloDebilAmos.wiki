@@ -41,4 +41,14 @@ Sobre ese tubo se ejecutan una serie de operaciones, llamadas primitivas:
 
 # Problema de la generación de permutaciones
 
+En primer lugar, se va a mostrar como resolver el problema de la generación de permutaciones. En la imagen, se muestra una definición gráfica del problema. Consiste en una aplicación biyectiva entre un conjunto de números consigo mismo.
+
+Por tanto, necesitamos generar todas las posibles combinaciones.
+
+# Diseño del programa molecular
+
+Se necesita un alfabeto, una representación las moléculas de ADN que se encuentran en el tubo.
+
+También, se necesita un tubo inicial, o de entrada, que contiene moléculas de ADN que modelan todas las posibles sucesiones.
+
 
