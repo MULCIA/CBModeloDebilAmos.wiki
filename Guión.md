@@ -61,3 +61,6 @@ El algoritmo es el que se muestra en pantalla, y consiste en aplicar una serie d
 Se reescribe el algoritmo de modo que se pueda etiquetar cada tubo en el algoritmo. Se representa con una fórmula matemática.
 
 Se busca probar la correción y la completitud, es decir, para cada caso se busca probar la invarianza, mediante un teorema, y la correción, mediante un corolario. De este modo, la fórmula cumplirá en cada caso que es verdadera al comenzar el bucle, que es invariante y que satisface la propiedad.
+
+# Verificación formal
+
