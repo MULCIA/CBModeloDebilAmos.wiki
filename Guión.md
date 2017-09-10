@@ -68,7 +68,15 @@ Se busca probar la correción y la completitud, es decir, para cada caso se busc
 
 # Problema del camino hamiltoniano
 
+Se busca un camino simple que recubra todo el grafo.
+
+# Diseño del programa molecular
+
 Este programa se modela igual que el anterior. Aquí cambia el algoritmo que se aplican diferentes filtrados: 
 
 * Se seleccionan las moleculas del tubo, tal que, el segundo elemento sea un camino del grafo.
 * De estas, se seleccionan aquellas tal que el tercer elemento es también un camino del grafo.
+
+# Verificación formal
+
+(Ver diapositiva)
