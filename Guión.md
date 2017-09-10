@@ -51,4 +51,9 @@ Se necesita un alfabeto, una representación las moléculas de ADN que se encuen
 
 También, se necesita un tubo inicial, o de entrada, que contiene moléculas de ADN que modelan todas las posibles sucesiones.
 
+El algoritmo es el que se muestra en pantalla, y consiste en aplicar una serie de filtrados: 
 
+* Un primer filtro para todas las posiciones se devuelven todas aquellas codificaciones, tal que, el resto de posiciones no contengan el valor contenido en la primera posiciones.
+* Un segundo filtro, a partir del anterior, que hace lo mismo pero comprobando que no es igual ni para la primera ni para la segunda posición.
+
+# Previo a la verificación formal
