@@ -64,3 +64,11 @@ Se busca probar la correción y la completitud, es decir, para cada caso se busc
 
 # Verificación formal
 
+(Ver diapositiva)
+
+# Problema del camino hamiltoniano
+
+Este programa se modela igual que el anterior. Aquí cambia el algoritmo que se aplican diferentes filtrados: 
+
+* Se seleccionan las moleculas del tubo, tal que, el segundo elemento sea un camino del grafo.
+* De estas, se seleccionan aquellas tal que el tercer elemento es también un camino del grafo.
